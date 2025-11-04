@@ -1,0 +1,53 @@
+﻿<Window x:Class="JogoDeFutebolWPF.Classes.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Simulação de Jogo de Futebol"
+        Height="500" Width="800"
+        Background="#FF1B5E20">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Text="⚽ Simulador de Jogo de Futebol ⚽" 
+                   FontSize="28" 
+                   FontWeight="Bold" 
+                   Foreground="White"
+                   HorizontalAlignment="Center"
+                   Margin="0,10,0,20"/>
+
+        <TextBox x:Name="txtSaida"
+                 Grid.Row="1"
+                 FontSize="16"
+                 TextWrapping="Wrap"
+                 IsReadOnly="True"
+                 VerticalScrollBarVisibility="Auto"
+                 Background="#FF2E7D32"
+                 Foreground="White"
+                 Padding="10"/>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+            <Button x:Name="btnIniciar"
+                    Content="Iniciar Jogo"
+                    Width="160" Height="45"
+                    FontSize="18"
+                    FontWeight="Bold"
+                    Background="#FF81C784"
+                    Foreground="Black"
+                    Click="btnIniciar_Click"
+                    Margin="0,0,10,0"/>
+            <Button x:Name="btnLimpar"
+                    Content="Limpar"
+                    Width="120" Height="45"
+                    FontSize="18"
+                    FontWeight="Bold"
+                    Background="#FF66BB6A"
+                    Foreground="Black"
+                    Click="btnLimpar_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
+
